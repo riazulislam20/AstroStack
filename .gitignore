@@ -1,0 +1,16 @@
+__pycache__/
+.venv/
+build/
+dist/
+build-*/
+dist-*/
+*.py[cod]
+*.fits
+*.fit
+*.fts
+*.tif
+*.tiff
+AstroStack-AI-Package/
+AstroStack-AI-Package.zip
+output/
+tmp/
